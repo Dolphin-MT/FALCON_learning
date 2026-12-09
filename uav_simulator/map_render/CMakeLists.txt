@@ -7,6 +7,9 @@ set(CMAKE_CXX_FLAGS_RELEASE "-O3 -Wall")
 
 find_package(Eigen3 REQUIRED)
 find_package(PCL 1.7 REQUIRED)
+# map_render_node.cpp include mesh_render.h（内含 <open3d/Open3D.h>），
+# 需要 Open3D 的 include 路径与 3rdparty（fmt / GLFW 等）头文件
+find_package(Open3D REQUIRED)
 
 find_package(catkin REQUIRED COMPONENTS
   roscpp
@@ -36,6 +39,7 @@ add_executable(map_render_node
 )
 target_link_libraries(map_render_node 
   ${catkin_LIBRARIES}
+  Open3D::Open3D
   -ldw
   -lglog
 )

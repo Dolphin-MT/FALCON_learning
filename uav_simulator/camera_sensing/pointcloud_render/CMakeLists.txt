@@ -12,8 +12,8 @@ set(CMAKE_CXX_FLAGS_RELEASE "-O3 -Wall")
 find_package(CUDA REQUIRED)
 set(CUDA_NVCC_FLAGS ${CUDA_NVCC_FLAGS};-O3 -use_fast_math)
 set(CUDA_NVCC_FLAGS "${CUDA_NVCC_FLAGS}" "--ptxas-options=-v")
-set(CUDA_NVCC_FLAGS -gencode arch=compute_61,code=sm_61;) # Titan Xp
-# set(CUDA_NVCC_FLAGS -gencode arch=compute_86,code=sm_86;) # 4090, sm_86 or sm_89 (CUDA 11.8+)
+# set(CUDA_NVCC_FLAGS -gencode arch=compute_61,code=sm_61;) # Titan Xp
+set(CUDA_NVCC_FLAGS -gencode arch=compute_86,code=sm_86;) # 4090, sm_86 or sm_89 (CUDA 11.8+)
 set(CUDA_PROPAGATE_HOST_FLAGS OFF)
 
 find_package(OpenCV REQUIRED)

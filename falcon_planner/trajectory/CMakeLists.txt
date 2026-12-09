@@ -21,6 +21,7 @@ find_package(catkin REQUIRED COMPONENTS
   voxel_mapping
   pcl_conversions
   exploration_utils
+  quadrotor_msgs
 )
 find_package(NLopt REQUIRED)
 set(NLopt_INCLUDE_DIRS ${NLOPT_INCLUDE_DIR})
@@ -41,7 +42,7 @@ generate_messages(
 catkin_package(
   INCLUDE_DIRS include
   LIBRARIES trajectory
-  CATKIN_DEPENDS message_runtime exploration_preprocessing voxel_mapping exploration_utils
+  CATKIN_DEPENDS message_runtime exploration_preprocessing voxel_mapping exploration_utils quadrotor_msgs
   # DEPENDS system_lib 
 )
  

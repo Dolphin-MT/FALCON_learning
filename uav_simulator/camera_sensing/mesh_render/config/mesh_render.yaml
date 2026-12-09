@@ -1,5 +1,6 @@
 mesh_render:
-  open3d_resource_path: /home/eason-studio/source/Open3D/build/bin/resources
+  # open3d_resource_path: /home/eason-studio/source/Open3D/build/bin/resources
+  open3d_resource_path: /usr/local/share/resources
   enable_depth: true
   enable_color: false
   render_rate: 15

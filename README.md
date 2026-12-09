@@ -110,6 +110,11 @@ The setup commands have been tested on Ubuntu 20.04 (ROS Noetic). If you are usi
     mesh_render:
       open3d_resource_path: /YOUR_Open3D_PATH/Open3D/build/bin/resources
   ```
+
+* 编译
+  catkin build -j4          # 全量增量编译，约 1 分钟
+  source devel/setup.bash
+  
 * Launch RViz visualization
   ``` 
     roslaunch exploration_manager rviz.launch
