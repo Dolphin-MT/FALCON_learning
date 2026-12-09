@@ -3,3 +3,5 @@ exploration_planner/utils/resource/*.txt
 exploration_planner/utils/resource/*.tsp
 exploration_planner/utils/resource/*.tsp
 exploration_planner/fast_planner/result/*
+# 运行产物
+falcon_planner/exploration_manager/log/
